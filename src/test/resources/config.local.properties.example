@@ -1,0 +1,10 @@
+# Copy this file to config.local.properties (gitignored) for local overrides
+base.url=http://localhost/opencart
+browser=chrome
+headless=false
+explicit.wait.seconds=15
+test.user.email=qa.local.user@example.com
+test.user.password=REPLACE_WITH_LOCAL_DUMMY_PASSWORD
+opencart.password.min=6
+opencart.password.max=40
+opencart.name.max=32

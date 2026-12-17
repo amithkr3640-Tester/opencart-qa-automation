@@ -1,0 +1,23 @@
+[
+  {
+    "testCaseId": "TC-LOG-02",
+    "scenario": "Registered email with invalid password",
+    "emailMode": "REGISTERED",
+    "passwordMode": "WRONG",
+    "expectedWarningFragment": "No match"
+  },
+  {
+    "testCaseId": "TC-LOG-03",
+    "scenario": "Unregistered email",
+    "emailMode": "UNREGISTERED",
+    "passwordMode": "VALID",
+    "expectedWarningFragment": "No match"
+  },
+  {
+    "testCaseId": "TC-LOG-04",
+    "scenario": "Blank email and password",
+    "emailMode": "BLANK",
+    "passwordMode": "BLANK",
+    "expectedWarningFragment": "No match"
+  }
+]

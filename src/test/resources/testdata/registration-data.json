@@ -1,0 +1,44 @@
+[
+  {
+    "testCaseId": "TC-REG-04-MIN-INVALID",
+    "scenario": "Password below verified OpenCart 4.1.0.4 minimum boundary (5 chars; min is 6)",
+    "firstName": "Alex",
+    "lastName": "Tester",
+    "emailMode": "UNIQUE",
+    "password": "abcde",
+    "agreePolicy": true,
+    "expectSuccess": false
+  },
+  {
+    "testCaseId": "TC-REG-04-MIN-VALID",
+    "scenario": "Password at verified OpenCart 4.1.0.4 minimum boundary (6 chars)",
+    "firstName": "Alex",
+    "lastName": "Tester",
+    "emailMode": "UNIQUE",
+    "password": "abcdef",
+    "agreePolicy": true,
+    "expectSuccess": true
+  },
+  {
+    "testCaseId": "TC-REG-06-INVALID-EMAIL",
+    "scenario": "Malformed email format",
+    "firstName": "Alex",
+    "lastName": "Tester",
+    "emailMode": "LITERAL",
+    "email": "invalid-email-format",
+    "password": "DummyPass123!",
+    "agreePolicy": true,
+    "expectSuccess": false
+  },
+  {
+    "testCaseId": "TC-REG-06-BLANK-FIELDS",
+    "scenario": "Blank required fields",
+    "firstName": "",
+    "lastName": "",
+    "emailMode": "LITERAL",
+    "email": "",
+    "password": "",
+    "agreePolicy": true,
+    "expectSuccess": false
+  }
+]

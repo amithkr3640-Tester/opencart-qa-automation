@@ -1,0 +1,10 @@
+target/
+reports/
+screenshots/
+*.log
+*.iml
+.idea/
+.vscode/
+.DS_Store
+.env
+src/test/resources/config.local.properties

@@ -1,0 +1,26 @@
+[
+  {
+    "testCaseId": "TC-CART-07-ZERO",
+    "scenario": "Zero quantity in cart clears item safely",
+    "quantity": "0",
+    "expectedMode": "EMPTY_CART"
+  },
+  {
+    "testCaseId": "TC-CART-07-NEGATIVE",
+    "scenario": "Negative quantity in cart never creates negative total",
+    "quantity": "-1",
+    "expectedMode": "EMPTY_CART"
+  },
+  {
+    "testCaseId": "TC-CART-08-DECIMAL",
+    "scenario": "Decimal quantity cast to integer (1.5 -> 1)",
+    "quantity": "1.5",
+    "expectedMode": "INTEGER_ONE"
+  },
+  {
+    "testCaseId": "TC-CART-09-NON-NUMERIC",
+    "scenario": "Non-numeric quantity ('abc') clears item safely without error",
+    "quantity": "abc",
+    "expectedMode": "EMPTY_CART"
+  }
+]
