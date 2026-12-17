@@ -5,12 +5,13 @@
         <listener class-name="com.opencart.qa.listeners.TestListener"/>
     </listeners>
 
-    <test name="REQ-01 Login, REQ-02 Registration, REQ-03 Add to Cart, REQ-04 Checkout, REQ-05 COD">
+    <test name="REQ-01 Login, REQ-02 Registration, REQ-03 Add to Cart, REQ-04 Checkout, REQ-05 COD, REQ-06 Orders">
         <classes>
             <class name="com.opencart.qa.tests.RegistrationTests"/>
             <class name="com.opencart.qa.tests.LoginTests"/>
             <class name="com.opencart.qa.tests.AddToCartTests"/>
             <class name="com.opencart.qa.tests.CheckoutTests"/>
+            <class name="com.opencart.qa.tests.OrderTests"/>
         </classes>
     </test>
 </suite>

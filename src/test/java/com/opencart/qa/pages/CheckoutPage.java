@@ -50,6 +50,7 @@ public class CheckoutPage extends BasePage {
     private static final By CHECKOUT_AGREE_CHECKBOX = By.id("input-checkout-agree");
 
     // Confirm Order
+    private static final By CONFIRM_ORDER_TOTAL_CELL = By.cssSelector("#checkout-confirm tfoot tr:last-child td:last-child");
     private static final By CONFIRM_BUTTON = By.id("button-confirm");
     private static final By DISABLED_CONFIRM_BUTTON = By.cssSelector("#checkout-payment button[disabled]");
     private static final By ALERT_SUCCESS = By.cssSelector("#alert .alert-success");
@@ -168,6 +169,10 @@ public class CheckoutPage extends BasePage {
 
     public boolean isConfirmOrderDisabled() {
         return isPresentAndVisibleNow(DISABLED_CONFIRM_BUTTON);
+    }
+
+    public String getConfirmOrderTotalText() {
+        return getText(CONFIRM_ORDER_TOTAL_CELL);
     }
 
     public void confirmOrderExpectingSuccess() {
